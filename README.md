@@ -131,7 +131,7 @@ billbrain-ai/
 ### 1. Clone & install
 
 ```bash
-git clone https://github.com/deepakprajapati/billbrain-ai.git
+git clone https://github.com/ayushhsuya2005-svg/billbrain-ai.git
 cd billbrain-ai
 python -m venv venv && source venv/bin/activate  # Windows: venv\Scripts\activate
 pip install -r requirement.txt
